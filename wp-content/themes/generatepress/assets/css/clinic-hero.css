@@ -127,7 +127,7 @@
 	margin-top: 2rem;
 }
 
-.clinic-hero__button {
+body.wp-theme-generatepress a.clinic-hero__button {
 	display: inline-flex;
 	min-height: 3.65rem;
 	align-items: center;
@@ -145,7 +145,7 @@
 	transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 
-.clinic-hero__button:hover {
+body.wp-theme-generatepress a.clinic-hero__button:hover {
 	background: #10584f;
 	box-shadow: 0 15px 28px rgba(23, 106, 97, 0.22);
 	color: #fff;
@@ -362,46 +362,6 @@
 	content: "";
 	transform: translateX(-50%);
 	animation: clinic-hero-scroll 1.6s ease-in-out infinite;
-}
-
-.clinic-care {
-	display: flex;
-	max-width: 1280px;
-	align-items: center;
-	justify-content: space-between;
-	gap: 2rem;
-	margin: 0 auto;
-	padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 8vw, 8rem);
-}
-
-.clinic-care__eyebrow {
-	margin-bottom: 0.65rem;
-	font-size: 0.7rem;
-}
-
-.clinic-care h2 {
-	margin: 0;
-	color: #173d3a;
-	font-family: Georgia, "Times New Roman", serif;
-	font-size: clamp(1.7rem, 3.3vw, 2.5rem);
-	font-weight: 500;
-	letter-spacing: -0.04em;
-	line-height: 1.2;
-}
-
-.clinic-care__link {
-	display: inline-flex;
-	flex: 0 0 auto;
-	align-items: center;
-	gap: 0.7rem;
-	color: #176a61;
-	font-size: 0.95rem;
-	font-weight: 700;
-	text-decoration: none;
-}
-
-.clinic-care__link:hover {
-	color: #10584f;
 }
 
 @keyframes clinic-hero-float {
