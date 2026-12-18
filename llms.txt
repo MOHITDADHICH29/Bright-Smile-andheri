@@ -8,7 +8,7 @@
 - Briefed hours: Monday–Saturday, 10:00 AM–8:00 PM; Sunday closed. Confirm details before relying on them.
 - Email: [dadhichmohit16@gmail.com](mailto:dadhichmohit16@gmail.com)
 - Phone: [+91 0000000000](tel:+9100000000)
-- The static GitHub Pages site has no active contact-form backend; contact by email or phone instead. Verify contact details are active before publication.
+- Inquiries can be submitted via the AJAX contact form on contact.html (powered by Formspree) or by email/phone.
 
 ## Services described
 
