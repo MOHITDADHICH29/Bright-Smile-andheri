@@ -1,5 +1,13 @@
 User-agent: *
-Disallow: /wp-admin/
-Allow: /wp-admin/admin-ajax.php
+Allow: /
 
-Sitemap: https://bright-smile-andheri.local/sitemap_index.xml
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://mohitdadhich29.github.io/Bright-Smile-andheri/sitemap.xml

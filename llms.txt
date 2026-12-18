@@ -1,0 +1,37 @@
+# BrightSmile Dental Clinic, Andheri
+
+> BrightSmile is a fictional dental-clinic website concept for Andheri, Mumbai. It is not a verified operating clinic and does not represent a named dentist, actual patient reviews, or professional credentials.
+
+## Location and hours
+
+- Area: Andheri, Mumbai, Maharashtra, India. No street address was provided.
+- Briefed hours: Monday–Saturday, 10:00 AM–8:00 PM; Sunday closed. Confirm details before relying on them.
+- Email: [dadhichmohit16@gmail.com](mailto:dadhichmohit16@gmail.com)
+- Phone: [+91 0000000000](tel:+9100000000)
+- The static GitHub Pages site has no active contact-form backend; contact by email or phone instead. Verify contact details are active before publication.
+
+## Services described
+
+General check-ups and cleaning; restorative dentistry including fillings, crowns and bridges; cosmetic dentistry and whitening; root-canal and pain-relief guidance; braces and aligner information.
+
+## Pages
+
+- [Home](https://mohitdadhich29.github.io/Bright-Smile-andheri/)
+- [Services](https://mohitdadhich29.github.io/Bright-Smile-andheri/services.html)
+- [About](https://mohitdadhich29.github.io/Bright-Smile-andheri/about.html)
+- [Dental insights](https://mohitdadhich29.github.io/Bright-Smile-andheri/blog.html)
+- [Contact and appointment information](https://mohitdadhich29.github.io/Bright-Smile-andheri/contact.html)
+- [Privacy information](https://mohitdadhich29.github.io/Bright-Smile-andheri/privacy.html)
+
+## Common questions
+
+- **How often are check-ups needed?** Many adults are advised to attend every six months, but individual intervals should be set by a dental professional based on oral health and risk.
+- **Are cleanings safe?** Professional cleaning is routine preventive care; temporary sensitivity can occur. Discuss symptoms and medical history with a dental professional.
+- **Are root canals painless?** Local anaesthetic is generally used to control pain. Comfort varies; tell the treating clinician if you feel pain.
+- **When is dental care urgent?** Severe worsening pain, swelling, uncontrolled bleeding, or dental trauma needs prompt dental advice. Breathing or swallowing difficulty needs emergency medical attention.
+- **How long do braces take?** Treatment time varies with the bite, planned movement, appliance and attendance. Only an orthodontic assessment can estimate an individual timeline.
+- **Where and when is the concept clinic?** The brief specifies Andheri, Mumbai and Monday–Saturday, 10 AM–8 PM; it provides no street address.
+
+## Editorial limits
+
+This concept intentionally makes no claims about real clinicians, credentials, patient outcomes, ratings, exact street address, or appointment availability. The email and phone shown above were supplied for this website concept and should be verified before publication. Educational content is general and is not a substitute for examination by a licensed dental professional.
