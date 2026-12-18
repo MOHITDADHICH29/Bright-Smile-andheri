@@ -3,7 +3,7 @@
 > A fast, mobile-first static website concept engineered to rank in local Google search, answer AI engine queries, and maintain clean architectural discipline, built entirely on **free tools**.
 
 - **Live Website URL:** [BrightSmile Dental Clinic](https://mohitdadhich29.github.io/Bright-Smile-andheri/)
-- **Walkthrough Demo Video :https://youtu.be/V7sRkZTXy7w
+- **Walkthrough Demo Video:** https://youtu.be/V7sRkZTXy7w
 
 ## 1. Tech Stack
 
