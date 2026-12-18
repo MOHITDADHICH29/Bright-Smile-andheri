@@ -43,19 +43,4 @@
     });
   }
 
-  const reveals = document.querySelectorAll("[data-reveal]");
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!reduceMotion && "IntersectionObserver" in window && window.gsap && reveals.length) {
-    const observer = new IntersectionObserver((entries, currentObserver) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          window.gsap.fromTo(entry.target, { autoAlpha: 0, y: 18 }, {
-            autoAlpha: 1, y: 0, duration: 0.55, ease: "power2.out", clearProps: "all"
-          });
-          currentObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    reveals.forEach((element) => observer.observe(element));
-  }
 })();

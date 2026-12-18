@@ -7,20 +7,64 @@
   <meta name="description" content="BrightSmile is a fictional Andheri clinic concept. Explore dental services, clinic details, patient guides and answers to common dental questions.">
   <meta name="theme-color" content="#0A2540">
   <link rel="canonical" href="https://mohitdadhich29.github.io/Bright-Smile-andheri/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="./assets/Dental-Clinic-Interior-Design-9-1024x682.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+
+
+  <link rel="preload" as="image" href="./assets/clinic-interior.webp" fetchpriority="high">
+  <style>
+    :root{color-scheme:light;--navy:#0a2540;--cyan:#00b4d8;--cyan-dark:#007f9a;--body:#4a5568;--paper:#fff;--line:#e5ebf0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:6rem}
+    body{margin:0;color:var(--body);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    img{display:block;max-width:100%}
+    button:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+    .skip-link{position:absolute;z-index:20;top:.5rem;left:.5rem;padding:.7rem 1rem;color:var(--navy);background:#fff;transform:translateY(-160%)}
+    .skip-link:focus{transform:none}
+    .container{width:min(1160px,calc(100% - 2.5rem));margin-inline:auto}
+    h1{margin:0 0 1rem;color:#fff;font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.15;letter-spacing:-.035em}
+    .lead{max-width:56ch;font-size:clamp(1.05rem,1.6vw,1.2rem)}
+    .site-header{position:sticky;z-index:10;top:0;border-bottom:1px solid rgb(10 37 64 / 7%);background:rgb(255 255 255 / 96%);backdrop-filter:blur(12px)}
+    .header-inner{display:flex;min-height:76px;align-items:center;justify-content:space-between;gap:1.25rem}
+    .brand{display:inline-flex;align-items:center;gap:.65rem;color:var(--navy);font-size:1.05rem;font-weight:850;white-space:nowrap}
+    .brand-mark{display:grid;width:38px;height:42px;place-items:center;color:var(--cyan)}
+    .brand-mark svg{width:34px;height:40px;fill:currentColor}
+    .site-nav{display:flex;align-items:center;gap:clamp(.8rem,2vw,1.7rem);color:var(--navy);font-size:.92rem;font-weight:650}
+    .header-action{display:flex;align-items:center;gap:.85rem}
+    .phone-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--navy);font-weight:700;white-space:nowrap}
+    .menu-toggle{display:none;width:44px;height:44px;place-items:center;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--navy)}
+    .icon{width:1.2em;height:1.2em;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.8}
+    .demo-note{padding:.55rem 1rem;background:#eafaff;color:var(--navy);text-align:center;font-size:.8rem}
+    .hero{position:relative;overflow:hidden;padding:clamp(4rem,8vw,7rem) 0 5rem;background:var(--navy);color:#fff}
+    .hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:clamp(2rem,6vw,5rem)}
+    .hero h1{color:#fff}
+    .hero p{color:rgb(255 255 255 / 83%)}
+    .hero-copy{max-width:590px}
+    .eyebrow{margin:0 0 .65rem;color:var(--cyan-dark);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .hero-copy .eyebrow{color:#7de8fa}
+    .hero-tag{display:inline-flex;margin-bottom:1.2rem;padding:.4rem .8rem;border:1px solid rgb(125 232 250 / 42%);border-radius:999px;color:#b7f5ff;font-size:.82rem;font-weight:700}
+    .actions{display:flex;flex-wrap:wrap;align-items:center;gap:.85rem}
+    .button{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:.55rem;padding:.72rem 1.25rem;border:1px solid transparent;border-radius:999px;background:var(--cyan);color:var(--navy);font-weight:750;line-height:1.2}
+    .button--light{background:#fff;color:var(--navy)}
+    .hero-grid .button{margin-top:.5rem}
+    .hero-visual{position:relative;min-height:300px;aspect-ratio:1.18/1}
+    .hero-visual img{width:100%;height:100%;border-radius:0 36px 0 36px;object-fit:cover}
+    .hero-arc{position:absolute;right:-18px;bottom:-18px;width:145px;height:145px;border:2px solid var(--cyan);border-radius:50%;opacity:.8}
+    @media(max-width:980px){.header-inner{flex-wrap:wrap;padding-block:.7rem}.menu-toggle{display:grid;margin-left:auto}.header-action{display:none}.site-nav{display:none;order:4;width:100%;align-items:stretch;flex-direction:column;gap:.2rem;padding:.6rem 0 .8rem}.site-nav.is-open{display:flex}.site-nav a:not(.button){padding:.55rem .25rem}.site-nav .button{align-self:flex-start;margin-top:.4rem}.hero-grid{grid-template-columns:1fr 1fr;gap:2rem}}
+    @media(max-width:700px){.container{width:min(100% - 2rem,560px)}.hero{padding-top:3rem}.hero-grid{grid-template-columns:1fr}.hero-copy{order:-1}.hero-visual{min-height:240px;aspect-ratio:1.25/1}}
+  </style>
+  <link rel="preload" href="./site.css" as="style">
   <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
   <meta property="og:title" content="BrightSmile Dental Clinic | Andheri, Mumbai">
   <meta property="og:description" content="Explore dental services, clinic details and answers to common questions for the BrightSmile Andheri website concept.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mohitdadhich29.github.io/Bright-Smile-andheri/">
-  <meta property="og:image" content="https://mohitdadhich29.github.io/Bright-Smile-andheri/assets/Dental-Clinic-Interior-Design-9-1024x682.jpg">
+  <meta property="og:image" content="https://mohitdadhich29.github.io/Bright-Smile-andheri/assets/clinic-interior.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BrightSmile Dental Clinic | Andheri, Mumbai">
   <meta name="twitter:description" content="Explore dental services, clinic details and answers to common questions for the BrightSmile Andheri website concept.">
-  <meta name="twitter:image" content="https://mohitdadhich29.github.io/Bright-Smile-andheri/assets/Dental-Clinic-Interior-Design-9-1024x682.jpg">
+  <meta name="twitter:image" content="https://mohitdadhich29.github.io/Bright-Smile-andheri/assets/clinic-interior.webp">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -31,7 +75,7 @@
         "name": "BrightSmile Dental Clinic",
         "description": "A fictional dental clinic website concept for Andheri, Mumbai; not a verified operating clinic.",
         "url": "https://mohitdadhich29.github.io/Bright-Smile-andheri/",
-        "image": "https://mohitdadhich29.github.io/Bright-Smile-andheri/assets/Dental-Clinic-Interior-Design-9-1024x682.jpg",
+        "image": "https://mohitdadhich29.github.io/Bright-Smile-andheri/assets/clinic-interior.webp",
         "email": "dadhichmohit16@gmail.com",
         "telephone": "+91 0000000000",
         "address": {
@@ -93,14 +137,14 @@
           <p class="lead">A simple starting point for dental-care information, clinic details and practical answers for Andheri.</p>
           <div class="actions"><a class="button" href="./contact.html">Contact the clinic <span class="arrow" aria-hidden="true">→</span></a><a class="button button--light" href="./services.html">Explore services</a></div>
         </div>
-        <figure class="hero-visual"><img src="./assets/Dental-Clinic-Interior-Design-9-1024x682.jpg" alt="Dental clinic interior" width="1024" height="682" fetchpriority="high"><span class="hero-arc" aria-hidden="true"></span></figure>
+        <figure class="hero-visual"><img src="./assets/clinic-interior.webp" alt="Dental clinic interior" width="800" height="533" fetchpriority="high" decoding="sync"><span class="hero-arc" aria-hidden="true"></span></figure>
       </div>
     </section>
 
     <section class="section">
       <div class="container split">
         <div><p class="eyebrow">Welcome</p><h2>Find the information you need</h2><p>Browse the department pages for service details, clinic background, dental articles and ways to get in touch. This is a fictional clinic website concept; verify details before making care decisions.</p></div>
-        <figure class="photo-frame"><picture><img src="./assets/STUDIO-R-2.png" alt="Dental treatment chair and consultation desk" width="1024" height="683" loading="lazy" decoding="async"></picture></figure>
+        <figure class="photo-frame"><picture><img src="./assets/studio-r-2.webp" alt="Dental treatment chair and consultation desk" width="800" height="534" loading="lazy" decoding="async"></picture></figure>
       </div>
     </section>
 
@@ -141,7 +185,6 @@
       <div class="footer-bottom"><span>© 2026 BrightSmile Dental Clinic, Andheri · Fictional website concept</span><span>Social profiles not supplied</span></div>
     </div>
   </footer>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="./site.js" defer></script>
+
 </body>
 </html>
